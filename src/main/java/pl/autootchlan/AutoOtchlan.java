@@ -52,7 +52,7 @@ public class AutoOtchlan implements ClientModInitializer {
             if (mc.player.containerMenu instanceof ChestMenu chest) {
                 menu = chest;
                 slot = 0;
-                przerwa = 10;
+                przerwa = 3;
                 czekanie = 0;
             }
             return;
@@ -70,6 +70,6 @@ public class AutoOtchlan implements ClientModInitializer {
         }
         mc.gameMode.handleInventoryMouseClick(menu.containerId, slot, 1, ClickType.THROW, mc.player);
         slot++;
-        przerwa = 4; // 4 ticki = 0,2 s
+        przerwa = 1; // 4 ticki = 0,2 s
     }
 }

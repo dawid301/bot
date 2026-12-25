@@ -62,7 +62,7 @@ public class AutoOtchlan implements ClientModInitializer {
         if (przerwa > 0) { przerwa--; return; }
 
         int rozmiar = menu.getRowCount() * 9;
-        while (slot < rozmiar && !menu.getSlot(slot).hasItem()) slot++;
+        while (slot < rozmiar && (!menu.getSlot(slot).hasItem() || slot == 45 || slot == 49)) slot++;
         if (slot >= rozmiar) {
             mc.player.closeContainer();
             menu = null;
